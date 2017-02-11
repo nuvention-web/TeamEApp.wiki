@@ -1,0 +1,4 @@
+#Project Details
+Our team mission is to help undergraduate students, particularly freshman, access and utilize the academic resources available on campus that best suit their needs.
+
+Our project will aggregate the various academic resources available through departments, offices, and student groups and create a more personal experience for students seeking assistance. Students will be able to filter resources by their specific needs and availability. The portal will provide profiles for the faculty, peer mentors, and instructor profiles which will detail the instructor's schedule and availability for help, how to contact them, and classes they feel they are qualified to assist in. Other aspects of the instructor profiles may include the types of students they feel they are best suited to help as instructors and the percentage of students who would recommend the instructor after seeking their help.
