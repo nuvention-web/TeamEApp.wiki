@@ -10,11 +10,12 @@ The sections are here; depending on the team they may warrant their own pages
     * For functions, the first letter of the first word should be lowercase
     * For classes, the first letter of the first word should be uppercase 
 - Put each class in its own file and give the file the same name as the class in camel case.
-- Our team will be following the [Meteor Code Style Guide](https://guide.meteor.com/code-style.html#meteor-features)
-- Our team will also be following the [Meteor File Structure](https://guide.meteor.com/structure.html#javascript-structure)
+- Our team will be following the [Angular Style Guide](https://angular.io/docs/ts/latest/guide/style-guide.html)
+- Our team will also be following the [Angular File Structure](https://angular.io/docs/ts/latest/guide/style-guide.html#!#file-tree) or this [Scalable File Structure](https://github.com/toddmotto/angular-styleguide#scalable-file-structure) 
 
 # Git Norms 
 - Our team will create a new branch for each individual bug, enhancement, story, or other issue.
+- Branches should be named with the a prefix that specifies the type or issue, the story or issue number, and a brief description. (ex: story1-initial-implementation-of-architecture)
 - GitHub Workflow
   1. Assess issue and assign priority and size
   2. Develop
@@ -28,7 +29,6 @@ The sections are here; depending on the team they may warrant their own pages
 TBD. Speaking of testing, are there tools that you be using (e.g. PHPunit, Jasmine, CURL).  Any proposed Testing Framework and Release Procedures.
 
 # Link to additional technical resources
-- [Meteor](https://guide.meteor.com/)
+- [Angular](https://angular.io/docs/js/latest/guide/index.html)
 - [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)
-- [Cascade Framework](http://cascade-framework.com/)
 - [MongoDB Documentation](https://docs.mongodb.com/manual/meta/style-guide/)
