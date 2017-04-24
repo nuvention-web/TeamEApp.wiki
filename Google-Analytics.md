@@ -1,0 +1,1 @@
+Google Analytics is implemented in the programs.html file. It treats each search by a user as an event and counts the number of times a certain string has been searched.
